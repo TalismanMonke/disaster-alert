@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DisasterLink</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"/>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🚨 DisasterLink</h1>
+        <p>Your safety platform</p>
+
+        <div class="buttons">
+            <button onclick="goToReport()">Report Incident</button>
+            <button onclick="showAlert()">View Alerts</button>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div id="map"></div>
+
+    <!-- OUTPUT -->
+    <div id="output"></div>
+
+    <!-- REPORT LIST -->
+    <div id="reportList"></div>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
